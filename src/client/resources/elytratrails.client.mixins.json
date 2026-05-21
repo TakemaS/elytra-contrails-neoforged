@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.imeetake.mixin.client",
+  "plugin": "com.imeetake.compat.CompatMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AvatarRendererMixin",
+    "CameraTwirlMixin",
+    "ClientLevelEntityRemovalMixin",
+    "ClientPacketListenerRemoveEntitiesMixin",
+    "ModelFeatureStorageAccessor",
+    "compat.EmfModelPartRootRegisterMixin",
+    "compat.cpm.CPMOrderedSubmitNodeCollectorMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
